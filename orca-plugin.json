@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "phosphor-amber",
+  "name": "Phosphor Amber",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "An Orca app and terminal theme inspired by 1980s amber-phosphor CRT displays.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "capabilities": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "phosphor-amber",
+        "title": "Phosphor Amber",
+        "path": "themes/phosphor-amber.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "phosphor-amber",
+        "title": "Phosphor Amber",
+        "path": "terminal/phosphor-amber.json"
+      }
+    ]
+  }
+}
