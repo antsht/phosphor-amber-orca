@@ -1,6 +1,6 @@
 # Phosphor Amber for Orca
 
-A dark Orca theme inspired by 1980s amber-phosphor terminals. Near-black brown surfaces, amber text, and a bright cursor carry through the app, editor, and terminal. Syntax highlighting and ANSI colors use shades of amber and gold.
+A dark Orca theme inspired by 1980s amber-phosphor terminals. Near-black brown surfaces, amber text, and a bright cursor carry through the app, editor, and terminal. The app, syntax highlighting, and ANSI palette draw from Omarchy’s Amber Mainframe theme. The terminal uses its full 16-color palette.
 
 ## Install
 

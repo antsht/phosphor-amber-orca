@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "phosphor-amber",
   "name": "Phosphor Amber",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "execution": "data",
   "description": "An Orca app and terminal theme inspired by 1980s amber-phosphor CRT displays.",
   "license": "MIT",
